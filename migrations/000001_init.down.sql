@@ -1,0 +1,7 @@
+DROP TABLE IF EXISTS fraud_flags;
+
+DROP TABLE IF EXISTS failed_events;
+
+DROP TABLE IF EXISTS bids;
+
+DROP TABLE IF EXISTS auctions;
