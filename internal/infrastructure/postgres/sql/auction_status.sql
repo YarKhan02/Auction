@@ -1,0 +1,1 @@
+SELECT status FROM auctions WHERE id = $1
